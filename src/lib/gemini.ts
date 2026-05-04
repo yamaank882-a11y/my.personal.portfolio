@@ -25,3 +25,5 @@ export async function sendMessage(message: string) {
     return "Error connecting to AI";
   }
 }
+
+

@@ -28,7 +28,7 @@ export default function Home() {
               className="text-5xl md:text-8xl font-bold font-display text-white mb-8 tracking-tighter leading-tight"
             >
               Software Engineer <br />
-              <span className="text-gradient">Full Stack Developer</span>
+              <span className="text-gradient ">Full Stack Developer</span>
             </motion.h1>
 
             <motion.p
